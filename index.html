@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nuoyan Yang’s personal homepage.">
+  <meta name="color-scheme" content="light dark">
+  <title>Nuoyan Yang</title>
+  <script>
+    try {
+      const theme = localStorage.getItem('theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch { /* The system theme still works when storage is blocked. */ }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a class="site-name" href="index.html">Nuoyan Yang</a>
+      <button class="theme-toggle" type="button" aria-pressed="false" hidden>
+        <span class="theme-icon" aria-hidden="true"></span> Dark mode
+      </button>
+    </header>
+
+    <main class="home">
+      <section class="intro" aria-labelledby="name">
+        <div class="signature">
+          <h1 class="wordmark" id="name"><span>Nuoyan Yang</span><svg viewBox="0 0 240 50" aria-hidden="true"></svg></h1>
+          <p class="location"><span aria-hidden="true">📍</span> Toronto, Canada</p>
+        </div>
+        <p class="bio">I am a data science and AI professional with a background in machine learning, statistical modeling, and applied mathematics. My experience spans financial risk modeling, insurance analytics, and applied machine learning research.</p>
+        <p class="bio">I am drawn to the intersection of data science, software engineering, and AI. What interests me most is how teams turn a promising model into a useful application that people can rely on as usage grows.</p>
+        <p class="bio">My current interests include applied machine learning and AI engineering, particularly generative AI applications powered by large language models. I am exploring how teams use MLOps and GenAIOps to move from experiments to production and monitor performance after launch.</p>
+        <a class="profile-link" href="https://www.linkedin.com/in/nuoyanyang/">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <figure class="cat-portrait">
+        <div class="scene">
+          <div class="window" aria-hidden="true">
+            <span class="aurora"></span>
+            <span class="orb"></span>
+            <span class="star star-one"></span>
+            <span class="star star-two"></span>
+            <span class="hill hill-back"></span>
+            <span class="hill hill-front"></span>
+          </div>
+          <div class="sill" aria-hidden="true"></div>
+          <button class="cat tuxedo" type="button" aria-label="Pet Mi the tuxedo cat" aria-describedby="cat-status" disabled>
+            <span class="tail"></span>
+            <span class="body"></span>
+            <span class="bib"></span>
+            <span class="paw paw-left"></span>
+            <span class="paw paw-right"></span>
+            <span class="head">
+              <span class="ear ear-left"></span>
+              <span class="ear ear-right"></span>
+              <span class="eye eye-left"></span>
+              <span class="eye eye-right"></span>
+              <span class="muzzle"></span>
+              <span class="nose"></span>
+              <span class="whiskers whiskers-left"></span>
+              <span class="whiskers whiskers-right"></span>
+            </span>
+            <span class="heart" aria-hidden="true">♥</span>
+          </button>
+          <button class="cat ginger" type="button" aria-label="Pet mi the ginger kitten" aria-describedby="cat-status" disabled>
+            <span class="tail"></span>
+            <span class="body"></span>
+            <span class="bib"></span>
+            <span class="paw paw-left"></span>
+            <span class="paw paw-right"></span>
+            <span class="head">
+              <span class="ear ear-left"></span>
+              <span class="ear ear-right"></span>
+              <span class="eye eye-left"></span>
+              <span class="eye eye-right"></span>
+              <span class="muzzle"></span>
+              <span class="nose"></span>
+              <span class="whiskers whiskers-left"></span>
+              <span class="whiskers whiskers-right"></span>
+            </span>
+            <span class="heart" aria-hidden="true">♥</span>
+          </button>
+          <button type="button" class="yarn" aria-label="Pass the yarn to the other cat" hidden>🧶</button>
+        </div>
+        <figcaption id="cat-status" role="status">Meet Mi &amp; mi. Tap either cat to say hello.</figcaption>
+        <div class="actions" hidden>
+          <button type="button" data-action="play">Roll yarn</button>
+          <button type="button" data-action="feed">Give treats</button>
+          <button type="button" data-action="nap">Nap time</button>
+        </div>
+      </figure>
+      <section class="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ul>
+          <li>
+            <strong>University of Waterloo</strong>
+            <span class="degree">Master of Data Science and Artificial Intelligence (MDSAI)</span>
+          </li>
+          <li>
+            <strong>Queen’s University</strong>
+            <span class="degree">Bachelor of Computing (Honours) with Distinction</span>
+            <span class="specialization">Specialization in Computing and Mathematics</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer><span>© 2026 Nuoyan Yang</span><span>Last updated <time datetime="2026-12-31">December 31, 2026</time></span></footer>
+  </div>
+</body>
+</html>
